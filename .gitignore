@@ -1,0 +1,10 @@
+# Only the rendered dashboard + assets should ever live in this repo.
+# Source data (raw_topics.csv etc.) must not be pushed.
+*.csv
+*.json
+raw_topics.*
+support_topics_*
+user_signals_*
+country_demand.*
+.lark_token.json
+__pycache__/
